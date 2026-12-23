@@ -442,6 +442,29 @@ strong { font-weight: 500; color: var(--fg); }
 .link:hover,
 .case:hover .link { color: var(--fg); gap: 9px; }
 
+/* text roll on hover (wrapped by main.js on mouse devices) */
+.roll {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding: 0.12em 0;
+  margin: -0.12em 0;
+}
+
+.roll__t { display: block; }
+
+.btn:hover .roll__t,
+.nav a:hover .roll__t,
+a.link:hover .roll__t,
+.case:hover .link .roll__t,
+.next__card:hover .link .roll__t,
+a.dd__row:hover .roll__t {
+  animation: roll-out 0.2s ease forwards, roll-in 0.2s ease 0.2s forwards;
+}
+
+@keyframes roll-out { to { transform: translate3d(0, -105%, 0); } }
+@keyframes roll-in { from { transform: translate3d(0, 100%, 0); } to { transform: translate3d(0, 0, 0); } }
+
 /* ---------- Hero / profile ---------- */
 
 .hero { padding-top: 48px; }

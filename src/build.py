@@ -33,7 +33,7 @@ PHOTO='images/portrait.webp'
 R='images/reviews/'
 WA='https://api.whatsapp.com/send/?phone=380668769983&text&type=phone_number&app_absent=0'
 X='https://x.com/serhiiiantoniuk'
-V='51'
+V='55'
 import re as _re
 _logo = open(os.path.join(ROOT, 'images', 'logo-sa.svg')).read().replace('fill="white"', 'fill="currentColor"')
 LOGO = _re.sub(r'<svg width="63" height="40"', '<svg class="logo__mark" width="63" height="40" aria-hidden="true" focusable="false"', _logo.strip())

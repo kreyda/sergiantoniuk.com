@@ -22,6 +22,28 @@
     else apply();
   });
 
+  /* ---------- Text roll on hover: the label slides up and back in from below ---------- */
+  if (!reduced && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.querySelectorAll('.btn, .nav a, .link, a.dd__row .dd__label').forEach((el) => {
+      [...el.childNodes].forEach((n) => {
+        if (n.nodeType !== 3 || !n.textContent.trim()) return;
+        const txt = n.textContent;
+        const lead = txt.match(/^\s*/)[0], trail = txt.match(/\s*$/)[0];
+        const roll = document.createElement('span');
+        roll.className = 'roll';
+        const inner = document.createElement('span');
+        inner.className = 'roll__t';
+        inner.textContent = txt.trim();
+        roll.appendChild(inner);
+        const frag = document.createDocumentFragment();
+        if (lead) frag.append(lead);
+        frag.append(roll);
+        if (trail) frag.append(trail);
+        n.replaceWith(frag);
+      });
+    });
+  }
+
   /* ---------- Mobile menu ---------- */
   const menuBtn = document.querySelector('[data-menu-btn]');
   const setMenu = (open) => {
