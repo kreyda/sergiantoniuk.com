@@ -223,7 +223,7 @@ CONTACT = f'''    <!-- ============ Contact ============ -->
         </span>
       </div>
       <div class="actions reveal">
-        <a class="btn" href="#" aria-disabled="true" title="CV link coming soon">{ic('cv')}Download CV</a>
+        <a class="btn" href="/CV/Sergi-Antoniuk-Senior-Product-Designer.pdf" target="_blank" rel="noopener">{ic('cv')}Download CV</a>
         <a class="btn" href="{LI}" target="_blank" rel="noopener">{ic('in')}LinkedIn</a>
         <a class="btn" href="{X}" target="_blank" rel="noopener">{ic('x')}X</a>
         <a class="btn" href="{DR}" target="_blank" rel="noopener">{ic('dr')}Dribbble</a>
@@ -372,7 +372,7 @@ index = head('Sergi Antoniuk — Product Designer & Creative Director',
         <a class="btn" href="{X}" target="_blank" rel="noopener">{ic('x')}X</a>
         <a class="btn" href="{DR}" target="_blank" rel="noopener">{ic('dr')}Dribbble</a>
         <a class="btn" href="{BE}" target="_blank" rel="noopener">{ic('be')}Behance</a>
-        <a class="btn" href="#" aria-disabled="true" title="CV link coming soon">{ic('cv')}CV</a>
+        <a class="btn" href="/CV/Sergi-Antoniuk-Senior-Product-Designer.pdf" target="_blank" rel="noopener">{ic('cv')}CV</a>
       </div>
     </section>
 
