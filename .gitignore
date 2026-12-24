@@ -1,2 +1,7 @@
 .DS_Store
 .claude/
+
+# CV folder: only the resume files are published
+CV/*
+!CV/Sergi-Antoniuk-Senior-Product-Designer.pdf
+!CV/Sergi-Antoniuk-Senior-Product-Designer.docx

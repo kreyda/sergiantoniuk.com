@@ -694,6 +694,8 @@ a.dd__row:hover .dd__go { color: var(--fg); transform: translate(1px, -1px); }
 
 .pills { display: flex; flex-wrap: wrap; gap: 6px; }
 
+.case__cta { margin-top: 20px; }
+
 .pill {
   display: inline-flex;
   align-items: center;

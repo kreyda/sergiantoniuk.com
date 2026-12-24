@@ -33,7 +33,7 @@ PHOTO='images/portrait.webp'
 R='images/reviews/'
 WA='https://api.whatsapp.com/send/?phone=380668769983&text&type=phone_number&app_absent=0'
 X='https://x.com/serhiiiantoniuk'
-V='55'
+V='57'
 import re as _re
 _logo = open(os.path.join(ROOT, 'images', 'logo-sa.svg')).read().replace('fill="white"', 'fill="currentColor"')
 LOGO = _re.sub(r'<svg width="63" height="40"', '<svg class="logo__mark" width="63" height="40" aria-hidden="true" focusable="false"', _logo.strip())
@@ -138,6 +138,7 @@ CASE = f'''        <a href="work/tao-bot.html" class="case reveal" aria-label="R
             <li class="pill">↓ ~35% time to trade</li>
             <li class="pill">↑ ~18% swap completion rate</li>
           </ul>
+          <span class="btn btn--solid case__cta">View project summary</span>
         </a>
 '''
 
@@ -155,6 +156,7 @@ CASE2 = f'''        <a href="work/fundnova.html" class="case reveal" aria-label=
             <li class="pill">↓ ~25% rule-related support tickets</li>
             <li class="pill">3 → 1 checkout pages</li>
           </ul>
+          <span class="btn btn--solid case__cta">View project summary</span>
         </a>
 '''
 
@@ -172,6 +174,7 @@ CASE3 = f'''        <a href="work/dorudao.html" class="case reveal" aria-label="
             <li class="pill">↓ ~30% time to first mint</li>
             <li class="pill">↑ ~15% mint completion rate</li>
           </ul>
+          <span class="btn btn--solid case__cta">View project summary</span>
         </a>
 '''
 
@@ -188,6 +191,7 @@ CASE4 = f'''        <a href="work/cluster.html" class="case reveal" aria-label="
             <li class="pill">↓ ~30% market selection time</li>
             <li class="pill">↓ ~25% transaction-related support tickets</li>
           </ul>
+          <span class="btn btn--solid case__cta">View project summary</span>
         </a>
 '''
 
